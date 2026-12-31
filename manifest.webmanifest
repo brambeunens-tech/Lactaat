@@ -1,0 +1,33 @@
+{
+  "name": "PisteLab Pro — Lactaat & Metabolisch Lab",
+  "short_name": "PisteLab Pro",
+  "description": "Professionele PWA voor 400 m lactaat- en VLamax-pistetesten, Mader metabolische analyse, wedstrijdvoedingsplan en atleet-CRM.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f9",
+  "theme_color": "#0f172a",
+  "lang": "nl-BE",
+  "categories": ["sports", "health", "fitness", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
